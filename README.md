@@ -203,7 +203,13 @@ Key observations include:
 
 This project uses the Lahman Baseball Database, available through the Society for American Baseball Research (SABR).
 
-The original database and adaptations of its data are subject to the Creative Commons Attribution-ShareAlike 3.0 Unported license.
+This database is copyright 1996-2025 by SABR, via generious donation from Sean Lahman.
+
+[Original Data Source](https://sabr.org/lahman-database/)
+
+[Original Database Documentation](https://github.com/myceliumdata/lahman-seed/blob/main/lahman_1871-2025_csv/readme2025.txt)
+
+The original database and adapted datasets are distributed under the Creative Commons Attribution-ShareAlike 3.0 Unported License.
 
 [Creative Commons Attribution-ShareAlike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/)
 
